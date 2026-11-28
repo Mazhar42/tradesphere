@@ -91,7 +91,7 @@ export function AgingPage() {
             <Taka value={report.totals.days_over_90} />
             <Taka value={report.totals.invoiced_due} />
             <Taka value={report.totals.on_account} />
-            <Taka value={report.totals.total} className="font-semibold" />
+            <Taka value={report.totals.total} className="font-medium" />
           </div>
         )}
       </Card>

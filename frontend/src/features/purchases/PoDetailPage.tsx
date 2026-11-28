@@ -26,7 +26,7 @@ function Stat({ label, value, tone, hint }: { label: string; value: ReactNode; t
   return (
     <Card className="p-4">
       <p className="text-xs font-medium tracking-wide text-muted uppercase">{label}</p>
-      <p className={cn('num mt-1.5 text-xl font-semibold', tone === 'warning' && 'text-warning', tone === 'success' && 'text-success', tone === 'danger' && 'text-danger')}>
+      <p className={cn('num mt-1.5 text-lg font-medium', tone === 'warning' && 'text-warning', tone === 'success' && 'text-success', tone === 'danger' && 'text-danger')}>
         {value}
       </p>
       {hint && <p className="mt-1 text-xs text-muted">{hint}</p>}

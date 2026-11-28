@@ -311,7 +311,7 @@ export function PoFormPage() {
           </div>
           <div className="flex items-center justify-between border-t border-border px-5 py-4">
             <span className="text-sm text-muted">{t('purchases.totalPreview')}</span>
-            <Taka value={totals.total} className="num text-xl font-semibold" />
+            <Taka value={totals.total} className="num text-lg font-medium" />
           </div>
         </Card>
 

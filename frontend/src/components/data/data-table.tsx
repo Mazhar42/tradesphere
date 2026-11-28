@@ -73,7 +73,7 @@ export function DataTable<T extends RowData>({
                   <th
                     key={header.id}
                     className={cn(
-                      'px-4 py-2.5 text-left text-xs font-semibold tracking-wide text-muted uppercase',
+                      'px-4 py-2.5 text-left text-xs font-medium tracking-wide text-muted uppercase',
                       alignClass(col),
                       col?.className,
                     )}

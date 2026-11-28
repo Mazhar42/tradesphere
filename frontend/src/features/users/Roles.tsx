@@ -130,7 +130,7 @@ export function RolesEditor() {
         {roles.data?.map((role) => (
           <div key={role.code} className="rounded-lg border border-border p-4">
             <div className="flex items-center justify-between gap-2">
-              <h3 className="font-semibold">{t(`roles.${role.code}`, role.name)}</h3>
+              <h3 className="font-medium">{t(`roles.${role.code}`, role.name)}</h3>
               {role.is_system ? (
                 <Badge>{t('roleEditor.builtIn')}</Badge>
               ) : (

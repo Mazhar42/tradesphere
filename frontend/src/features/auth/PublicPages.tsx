@@ -28,7 +28,7 @@ function Shell({ title, children }: { title: string; children: ReactNode }) {
       </div>
       <main className="flex flex-1 items-start justify-center px-4 py-10">
         <div className="w-full max-w-sm space-y-5">
-          <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
+          <h1 className="text-xl font-medium tracking-tight">{title}</h1>
           {children}
           <Link to="/login" className="inline-block text-sm text-primary underline">
             {t('account.backToLogin')}

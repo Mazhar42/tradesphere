@@ -206,7 +206,7 @@ export function PurchaseReturnPage() {
 
       <div className="flex items-center justify-between">
         <p className="text-sm text-muted">
-          {t('returns.creditValue')}: <Taka value={total} className="font-semibold" />
+          {t('returns.creditValue')}: <Taka value={total} className="font-medium" />
         </p>
         <Button loading={save.isPending} onClick={() => save.mutate()}>
           {t('returns.postReturn')}

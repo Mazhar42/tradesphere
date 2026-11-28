@@ -111,7 +111,7 @@ function Sidebar({ collapsed, onNavigate }: { collapsed: boolean; onNavigate?: (
         return (
           <div key={section.label} className="flex flex-col gap-0.5">
             {!collapsed && (
-              <p className="px-3 pb-1 text-[11px] font-semibold tracking-wider text-sidebar-muted uppercase">
+              <p className="px-3 pb-1 text-[11px] font-medium tracking-wider text-sidebar-muted uppercase">
                 {t(section.label)}
               </p>
             )}
@@ -151,8 +151,8 @@ function Sidebar({ collapsed, onNavigate }: { collapsed: boolean; onNavigate?: (
                   title={collapsed ? t(item.label) : undefined}
                   onClick={onNavigate}
                   activeOptions={{ exact: item.to === '/' }}
-                  className={cn(base, 'transition-colors hover:bg-sidebar-active hover:text-white')}
-                  activeProps={{ className: 'bg-sidebar-active text-white font-medium' }}
+                  className={cn(base, 'transition-colors hover:bg-surface-muted hover:text-foreground')}
+                  activeProps={{ className: 'bg-sidebar-active text-primary font-medium' }}
                 >
                   {content}
                 </Link>
@@ -184,12 +184,12 @@ function UserMenu() {
           type="button"
           className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm hover:bg-surface-muted"
         >
-          <span className="flex size-8 items-center justify-center rounded-full bg-primary-soft text-xs font-semibold text-primary">
+          <span className="flex size-8 items-center justify-center rounded-full bg-primary-soft text-xs font-medium text-primary">
             {initials}
           </span>
           <span className="hidden text-left leading-tight sm:block">
             {user.tenants.length > 1 && (
-              <span className="block text-xs font-semibold text-primary">{user.tenant?.name}</span>
+              <span className="block text-xs font-medium text-primary">{user.tenant?.name}</span>
             )}
             <span className="block font-medium">{user.full_name}</span>
             <span className="block text-xs text-muted">
@@ -217,7 +217,7 @@ function UserMenu() {
                   key={dealer.id}
                   disabled={dealer.id === user.tenant?.id}
                   onSelect={() => void switchTenant(dealer.id).then(() => navigate({ to: '/' }))}
-                  className="flex cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm outline-none data-[disabled]:font-semibold data-[highlighted]:bg-surface-muted"
+                  className="flex cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm outline-none data-[disabled]:font-medium data-[highlighted]:bg-surface-muted"
                 >
                   {dealer.name}
                 </DropdownMenu.Item>
@@ -292,7 +292,7 @@ export function AppLayout() {
       {/* Desktop sidebar */}
       <aside
         className={cn(
-          'sticky top-0 hidden h-screen shrink-0 bg-sidebar text-sidebar-foreground transition-[width] lg:block',
+          'sticky top-0 hidden h-screen shrink-0 border-r border-border bg-sidebar text-sidebar-foreground transition-[width] lg:block',
           collapsed ? 'w-[72px]' : 'w-64',
         )}
       >
@@ -342,7 +342,7 @@ export function AppLayout() {
           </Button>
           <UserMenu />
         </header>
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
+        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-8 lg:px-10">
           {user?.subscription_status && ['past_due', 'read_only', 'suspended'].includes(user.subscription_status) && (
             <p role="status" className="mb-4 rounded-lg bg-warning-soft px-3 py-2 text-sm text-warning">
               {t(`billing.banner.${user.subscription_status}`)}

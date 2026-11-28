@@ -59,7 +59,7 @@ function Summary({ items }: { items: { label: string; value: ReactNode }[] }) {
       {items.map((item) => (
         <Card key={item.label} className="p-5">
           <p className="text-sm font-medium text-muted">{item.label}</p>
-          <p className="num mt-2 text-xl font-semibold">{item.value}</p>
+          <p className="num mt-2 text-lg font-medium">{item.value}</p>
         </Card>
       ))}
     </div>
@@ -98,8 +98,8 @@ function ProfitLossTab({ from, to }: { from: string; to: string }) {
         <tbody>
           {lines.map((line, index) => (
             <tr key={index} className="border-b border-border last:border-0">
-              <td className={cn('px-5 py-2.5', line.strong && 'font-semibold')}>{line.label}</td>
-              <td className={cn('px-5 py-2.5 text-right', line.strong && 'font-semibold')}>{line.value}</td>
+              <td className={cn('px-5 py-2.5', line.strong && 'font-medium')}>{line.label}</td>
+              <td className={cn('px-5 py-2.5 text-right', line.strong && 'font-medium')}>{line.value}</td>
             </tr>
           ))}
         </tbody>

@@ -48,7 +48,7 @@ export function SupportAccess() {
   return (
     <Card className="space-y-4 p-4">
       <div>
-        <h2 className="font-semibold">{t('support.title')}</h2>
+        <h2 className="font-medium">{t('support.title')}</h2>
         <p className="text-sm text-muted">{t('support.help')}</p>
       </div>
       <ul className="divide-y divide-border">

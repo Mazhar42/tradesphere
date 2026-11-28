@@ -418,7 +418,7 @@ export function InvoiceFormPage() {
             <Row label={t('sales.gross')} value={<Taka value={totals.gross} />} />
             <Row label={t('sales.dealerDiscount')} value={<Taka value={totals.dealer} />} />
             <Row label={t('sales.companyDiscount')} value={<Taka value={totals.company} />} hint={t('sales.companyDiscountHint')} />
-            <Row label={t('sales.net')} value={<Taka value={totals.net} className="font-semibold" />} strong />
+            <Row label={t('sales.net')} value={<Taka value={totals.net} className="font-medium" />} strong />
             <Row label={t('sales.dueAfterPayment')} value={<Taka value={dueNow} className={cmpMoney(dueNow, '0') > 0 ? 'text-danger' : ''} />} />
           </dl>
         </Card>

@@ -184,7 +184,7 @@ function JobCard({ jobId, entities }: { jobId: number; entities: Entity[] }) {
   return (
     <Card className="space-y-3 p-4 text-sm">
       <div className="flex flex-wrap items-center gap-2">
-        <span className="font-semibold">
+        <span className="font-medium">
           #{data.id} {t(`imports.entities.${data.entity}`, data.entity)}
         </span>
         <Badge>{t(`imports.status.${data.status}`, data.status)}</Badge>
@@ -286,7 +286,7 @@ function Cutover() {
   if (!data?.cutover_date) return null
   return (
     <Card className="space-y-2 p-4 text-sm">
-      <h2 className="font-semibold">{t('imports.signOffTitle', { date: data.cutover_date })}</h2>
+      <h2 className="font-medium">{t('imports.signOffTitle', { date: data.cutover_date })}</h2>
       <p className="text-muted">{t('imports.signOffHelp')}</p>
       {!data.reconcile_ok && <p className="text-danger">{data.reconcile_issues.join('; ')}</p>}
       <table className="w-full">

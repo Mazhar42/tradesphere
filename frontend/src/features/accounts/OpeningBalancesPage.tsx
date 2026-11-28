@@ -72,7 +72,7 @@ function CurrentOpening({ onReversed }: { onReversed: () => void }) {
       />
       <dl className="grid gap-4 p-5 sm:grid-cols-2 lg:grid-cols-5">
         {([['stock', 'stock_value'], ['customers', 'customer_dues'], ['supplierAdvance', 'supplier_advance'], ['claims', 'claims_receivable'], ['cash', 'cash']] as const).map(([label, key]) => (
-          <div key={key}><dt className="text-xs text-muted uppercase">{t(`opening.sections.${label}`)}</dt><dd className="num font-semibold"><Taka value={String(s[key] ?? '0')} /></dd></div>
+          <div key={key}><dt className="text-xs text-muted uppercase">{t(`opening.sections.${label}`)}</dt><dd className="num font-medium"><Taka value={String(s[key] ?? '0')} /></dd></div>
         ))}
       </dl>
       <ConfirmDialog
@@ -210,7 +210,7 @@ export function OpeningBalancesPage() {
                 <Remove onClick={() => del(setStock, l.k)} />
               </div>
             ))}
-            {stock.length > 0 && <div className="flex justify-between px-5 py-3 text-sm"><span className="text-muted">{t('opening.stockValue')}</span><Taka value={totals.stock} className="num font-semibold" /></div>}
+            {stock.length > 0 && <div className="flex justify-between px-5 py-3 text-sm"><span className="text-muted">{t('opening.stockValue')}</span><Taka value={totals.stock} className="num font-medium" /></div>}
           </Section>
 
           <Section title={t('opening.sections.customers')} hint={t('opening.customersHint')} addLabel={t('opening.add')} onAdd={() => setDues((r) => [...r, { k: id(), customer: null, amount: '' }])}>

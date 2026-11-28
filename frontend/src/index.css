@@ -27,10 +27,12 @@
   --color-success: oklch(0.596 0.145 163.2);
   --color-success-soft: oklch(0.979 0.021 166.1);
 
-  --color-sidebar: oklch(0.208 0.042 265.8);
-  --color-sidebar-foreground: oklch(0.869 0.022 252.9);
-  --color-sidebar-active: oklch(0.279 0.041 260);
-  --color-sidebar-muted: oklch(0.554 0.046 257.4);
+  /* Light theme: a white rail. The dark-theme values are below. */
+  --color-sidebar: oklch(1 0 0);
+  --color-sidebar-foreground: oklch(0.38 0.03 264);
+  --color-sidebar-strong: oklch(0.21 0.034 264);
+  --color-sidebar-active: oklch(0.953 0.051 180.8);
+  --color-sidebar-muted: oklch(0.551 0.027 264);
 }
 
 .dark {
@@ -48,12 +50,16 @@
   --color-warning-soft: oklch(0.32 0.06 70);
   --color-success-soft: oklch(0.3 0.06 165);
   --color-sidebar: oklch(0.14 0.02 265);
+  --color-sidebar-foreground: oklch(0.869 0.022 252.9);
+  --color-sidebar-strong: oklch(1 0 0);
   --color-sidebar-active: oklch(0.22 0.03 262);
+  --color-sidebar-muted: oklch(0.554 0.046 257.4);
 }
 
 @layer base {
   html {
     color-scheme: light;
+    font-size: 15px;
   }
   html.dark {
     color-scheme: dark;
