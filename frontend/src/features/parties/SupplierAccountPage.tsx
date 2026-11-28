@@ -127,7 +127,7 @@ export function SupplierAccountPage() {
       <div className="mb-6 grid gap-4 sm:grid-cols-3">
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('supplierAccount.position')}</p>
-          <p className={cn('num mt-1.5 text-xl font-semibold', s?.position === 'payable' && 'text-danger', s?.position === 'advance' && 'text-warning')}>
+          <p className={cn('num mt-1.5 text-lg font-medium', s?.position === 'payable' && 'text-danger', s?.position === 'advance' && 'text-warning')}>
             <Taka value={s?.position === 'payable' ? s.payable : s?.advance} />
           </p>
           <div className="mt-1.5"><Badge tone={s?.position === 'payable' ? 'danger' : s?.position === 'advance' ? 'warning' : 'success'}>{t(`supplierAccount.${s?.position ?? 'settled'}`)}</Badge></div>
@@ -135,12 +135,12 @@ export function SupplierAccountPage() {
         </Card>
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('supplierAccount.outstandingGoods')}</p>
-          <p className="num mt-1.5 text-xl font-semibold"><Taka value={s?.outstanding_po_value} /></p>
+          <p className="num mt-1.5 text-lg font-medium"><Taka value={s?.outstanding_po_value} /></p>
           <p className="mt-2 text-xs text-muted">{t('supplierAccount.outstandingGoodsHint')}</p>
         </Card>
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('supplierAccount.openOrders')}</p>
-          <p className="num mt-1.5 text-xl font-semibold">{formatNumber(s?.open_po_count ?? 0, lang)}</p>
+          <p className="num mt-1.5 text-lg font-medium">{formatNumber(s?.open_po_count ?? 0, lang)}</p>
         </Card>
       </div>
 

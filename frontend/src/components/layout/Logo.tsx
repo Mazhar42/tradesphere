@@ -19,7 +19,7 @@ export function Logo({ inverted = false, compact = false }: { inverted?: boolean
       </svg>
       {!compact && (
         <div className="leading-tight">
-          <div className={cn('font-semibold', inverted ? 'text-white' : 'text-foreground')}>
+          <div className={cn('font-medium', inverted ? 'text-sidebar-strong' : 'text-foreground')}>
             {t('app.name')}
           </div>
           <div className={cn('text-xs', inverted ? 'text-sidebar-muted' : 'text-muted')}>

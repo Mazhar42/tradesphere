@@ -47,10 +47,10 @@ export function LoginPage() {
 
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
-      <div className="hidden flex-col justify-between bg-sidebar p-10 text-sidebar-foreground lg:flex">
+      <div className="dark hidden flex-col justify-between bg-sidebar p-10 text-sidebar-foreground lg:flex">
         <Logo inverted />
         <div className="max-w-md">
-          <p className="text-3xl leading-snug font-semibold text-white">
+          <p className="text-2xl leading-snug font-medium text-white">
             Stock, sales, dues and company claims — accurate to the last paisa.
           </p>
           <p className="mt-4 text-sm text-sidebar-muted">
@@ -70,7 +70,7 @@ export function LoginPage() {
         <div className="flex flex-1 items-center justify-center px-4 pb-16">
           <form onSubmit={onSubmit} className="w-full max-w-sm space-y-5" noValidate>
             <div>
-              <h1 className="text-2xl font-semibold tracking-tight">{t('auth.welcome')}</h1>
+              <h1 className="text-xl font-medium tracking-tight">{t('auth.welcome')}</h1>
               <p className="mt-1 text-sm text-muted">{t('auth.subtitle')}</p>
             </div>
             {error && (

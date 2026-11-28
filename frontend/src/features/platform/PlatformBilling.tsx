@@ -79,7 +79,7 @@ export function PlatformBilling({ call, tenantIds }: { call: PlatformCall; tenan
 
   return (
     <Card className="space-y-3 p-4 text-sm">
-      <h2 className="font-semibold">{t('billing.title')}</h2>
+      <h2 className="font-medium">{t('billing.title')}</h2>
       {error && (
         <p role="alert" className="text-danger">
           {error}

@@ -21,7 +21,7 @@ const onError = (error: Error) => toast.error(error.message)
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <Card className="space-y-4 p-4">
-      <h2 className="font-semibold">{title}</h2>
+      <h2 className="font-medium">{title}</h2>
       {children}
     </Card>
   )

@@ -95,7 +95,7 @@ export function GlobalSearch() {
           {results.data?.length === 0 && <p className="p-2 text-sm text-muted">{t('search.none')}</p>}
           {results.data?.map((group) => (
             <section key={group.group} className="mb-2">
-              <h2 className="px-2 py-1 text-xs font-semibold text-muted uppercase">{t(`search.groups.${group.group}`)}</h2>
+              <h2 className="px-2 py-1 text-xs font-medium text-muted uppercase">{t(`search.groups.${group.group}`)}</h2>
               {group.hits.map((hit) => (
                 <Link key={hit.id} to={hit.url as '/'} onClick={close} className="flex justify-between gap-3 rounded-md px-2 py-1.5 text-sm hover:bg-surface-muted">
                   <span className="truncate">{hit.title}</span>

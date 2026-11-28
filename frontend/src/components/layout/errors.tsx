@@ -11,7 +11,7 @@ export function NotFoundPage() {
   return (
     <Card className="mx-auto mt-10 flex max-w-lg flex-col items-center gap-3 px-6 py-12 text-center">
       <SearchX className="size-9 text-muted" aria-hidden />
-      <h1 className="text-lg font-semibold">{t('notFound.title')}</h1>
+      <h1 className="text-lg font-medium">{t('notFound.title')}</h1>
       <p className="text-sm text-muted">{t('notFound.body')}</p>
       <Link to="/" className="text-sm font-medium text-primary underline">
         {t('notFound.home')}
@@ -31,7 +31,7 @@ export function CrashPage() {
     <Card className="mx-auto mt-10 flex max-w-lg flex-col items-center gap-3 px-6 py-12 text-center">
       <div role="alert" className="flex flex-col items-center gap-3">
         <AlertTriangle className="size-9 text-danger" aria-hidden />
-        <h1 className="text-lg font-semibold">{t('crash.title')}</h1>
+        <h1 className="text-lg font-medium">{t('crash.title')}</h1>
         <p className="text-sm text-muted">{t('crash.body')}</p>
       </div>
       <Button variant="outline" onClick={() => window.location.reload()}>

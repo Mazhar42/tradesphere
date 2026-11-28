@@ -211,7 +211,7 @@ export function ProductFormDialog({ open, onOpenChange, product }: Props) {
     >
       <form id="product-form" onSubmit={onSubmit} className="space-y-6" noValidate>
         <section className="grid gap-4 sm:grid-cols-2">
-          <h3 className="text-sm font-semibold text-muted sm:col-span-2">{t('products.details')}</h3>
+          <h3 className="text-sm font-medium text-muted sm:col-span-2">{t('products.details')}</h3>
           <Field label={t('products.sku')} htmlFor="sku" error={errors.sku?.message}>
             <Input id="sku" className="uppercase" aria-invalid={!!errors.sku} {...register('sku')} />
           </Field>
@@ -263,7 +263,7 @@ export function ProductFormDialog({ open, onOpenChange, product }: Props) {
 
         <section className="grid gap-4 sm:grid-cols-3">
           <div className="flex items-baseline justify-between sm:col-span-3">
-            <h3 className="text-sm font-semibold text-muted">
+            <h3 className="text-sm font-medium text-muted">
               {t('products.pricing')}{' '}
               <span className="font-normal">({t('products.perBase', { unit: baseCode })})</span>
             </h3>
@@ -375,7 +375,7 @@ export function ProductFormDialog({ open, onOpenChange, product }: Props) {
         </section>
 
         <section className="grid gap-4 sm:grid-cols-3">
-          <h3 className="text-sm font-semibold text-muted sm:col-span-3">{t('products.tracking')}</h3>
+          <h3 className="text-sm font-medium text-muted sm:col-span-3">{t('products.tracking')}</h3>
           <Field
             label={t('products.reorderLevel')}
             htmlFor="reorder_level"

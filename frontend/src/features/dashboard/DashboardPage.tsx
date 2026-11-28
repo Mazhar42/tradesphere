@@ -33,7 +33,7 @@ function Kpi({
           <Icon className="size-4" aria-hidden />
         </span>
       </div>
-      <p className={`num mt-3 text-2xl font-semibold ${value ? '' : 'text-muted/60'}`}>{value ?? '৳ —'}</p>
+      <p className={`num mt-3 text-xl font-medium ${value ? '' : 'text-muted/60'}`}>{value ?? '৳ —'}</p>
       <p className="mt-1 text-xs text-muted">{restricted ? t('dashboard.restricted') : hint}</p>
     </Card>
   )
@@ -158,7 +158,7 @@ export function DashboardPage() {
           {d && (
             <Card className="p-5">
               <p className="text-sm font-medium text-muted">{t('dashboard.cashAndBank')}</p>
-              <p className="num mt-2 text-xl font-semibold">{money(d.cash_total)}</p>
+              <p className="num mt-2 text-lg font-medium">{money(d.cash_total)}</p>
               <Link to="/accounts" className="mt-1 inline-block text-xs text-primary hover:underline">{t('dashboard.viewAccounts')}</Link>
             </Card>
           )}
@@ -166,12 +166,12 @@ export function DashboardPage() {
             <>
               <Card className="p-5">
                 <p className="flex items-center gap-1.5 text-sm font-medium text-muted"><AlertTriangle className="size-4 text-warning" aria-hidden />{t('stock.lowStock')}</p>
-                <p className="num mt-2 text-xl font-semibold">{formatNumber(stockTotals.data.low_stock_count, lang)}</p>
+                <p className="num mt-2 text-lg font-medium">{formatNumber(stockTotals.data.low_stock_count, lang)}</p>
                 <Link to="/stock" className="mt-1 inline-block text-xs text-primary hover:underline">{t('dashboard.viewStock')}</Link>
               </Card>
               <Card className="p-5">
                 <p className="flex items-center gap-1.5 text-sm font-medium text-muted"><AlertTriangle className="size-4 text-warning" aria-hidden />{t('stock.expiringSoon')}</p>
-                <p className="num mt-2 text-xl font-semibold">{formatNumber(stockTotals.data.expiring_soon_count, lang)}</p>
+                <p className="num mt-2 text-lg font-medium">{formatNumber(stockTotals.data.expiring_soon_count, lang)}</p>
                 <p className="mt-1 text-xs text-muted">{t('stock.withinDays', { days: formatNumber(stockTotals.data.near_expiry_days, lang) })}</p>
               </Card>
             </>

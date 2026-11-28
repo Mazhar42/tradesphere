@@ -88,7 +88,7 @@ export function BillingPage() {
       {data?.status && (
         <Card className="space-y-2 p-4 text-sm">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="font-semibold">{data.plan_name}</span>
+            <span className="font-medium">{data.plan_name}</span>
             <Badge>{t(`billing.status.${data.status}`)}</Badge>
             {data.price && <span>{formatMoney(data.price, lang)}</span>}
           </div>

@@ -122,7 +122,7 @@ export function PlatformApp() {
       ) : (
         <>
           <Card className="overflow-x-auto p-4">
-            <h2 className="mb-2 font-semibold">{t('platform.dealerships')}</h2>
+            <h2 className="mb-2 font-medium">{t('platform.dealerships')}</h2>
             <table className="w-full text-sm">
               <tbody>
                 {tenants.map((tenant) => (
@@ -151,7 +151,7 @@ export function PlatformApp() {
           </Card>
           {jobs && (
             <Card className="p-4">
-              <h2 className="mb-2 font-semibold">{t('platform.jobs')}</h2>
+              <h2 className="mb-2 font-medium">{t('platform.jobs')}</h2>
               <p className="text-sm">
                 {t('platform.jobCounts', {
                   queued: jobs.queued,
@@ -168,7 +168,7 @@ export function PlatformApp() {
           )}
           <PlatformBilling call={platformCall} tenantIds={tenants.map((tenant) => tenant.id)} />
           <Card className="p-4">
-            <h2 className="mb-2 font-semibold">{t('platform.audit')}</h2>
+            <h2 className="mb-2 font-medium">{t('platform.audit')}</h2>
             <ul className="space-y-1 text-sm">
               {audit.map((row) => (
                 <li key={row.id}>

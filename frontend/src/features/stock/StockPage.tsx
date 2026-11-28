@@ -216,20 +216,20 @@ export function StockPage() {
         {showCost && (
           <Card className="p-4">
             <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('dashboard.stockValue')}</p>
-            <p className="num mt-1.5 text-xl font-semibold">{formatMoney(totals.data?.total_value, lang)}</p>
+            <p className="num mt-1.5 text-lg font-medium">{formatMoney(totals.data?.total_value, lang)}</p>
           </Card>
         )}
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('stock.productsInStock')}</p>
-          <p className="num mt-1.5 text-xl font-semibold">{formatNumber(totals.data?.products_in_stock ?? 0, lang)}</p>
+          <p className="num mt-1.5 text-lg font-medium">{formatNumber(totals.data?.products_in_stock ?? 0, lang)}</p>
         </Card>
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('stock.lowStock')}</p>
-          <p className="num mt-1.5 text-xl font-semibold text-warning">{formatNumber(totals.data?.low_stock_count ?? 0, lang)}</p>
+          <p className="num mt-1.5 text-lg font-medium text-warning">{formatNumber(totals.data?.low_stock_count ?? 0, lang)}</p>
         </Card>
         <Card className="p-4">
           <p className="text-xs font-medium tracking-wide text-muted uppercase">{t('stock.expiringSoon')}</p>
-          <p className="num mt-1.5 text-xl font-semibold text-warning">{formatNumber(totals.data?.expiring_soon_count ?? 0, lang)}</p>
+          <p className="num mt-1.5 text-lg font-medium text-warning">{formatNumber(totals.data?.expiring_soon_count ?? 0, lang)}</p>
           <p className="mt-1 text-xs text-muted">{t('stock.withinDays', { days: formatNumber(totals.data?.near_expiry_days ?? 30, lang) })}</p>
         </Card>
       </div>

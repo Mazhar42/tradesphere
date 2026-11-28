@@ -132,7 +132,7 @@ function PaymentAccounts() {
   return (
     <div className="p-4">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <p className="text-sm text-muted">{t('accounts.totalHeld')}: <Taka value={total.toFixed(2)} className="font-semibold text-foreground" /></p>
+        <p className="text-sm text-muted">{t('accounts.totalHeld')}: <Taka value={total.toFixed(2)} className="font-medium text-foreground" /></p>
         {can('finance:write') && (
           <Button size="sm" onClick={() => setOpen(true)}><Plus className="size-4" /> {t('accounts.newAccount')}</Button>
         )}
@@ -147,7 +147,7 @@ function PaymentAccounts() {
               </div>
               {!a.is_active && <Badge>{t('common.inactive')}</Badge>}
             </div>
-            <p className={`num mt-3 text-2xl font-semibold ${cmpMoney(a.balance, '0') < 0 ? 'text-danger' : ''}`}><Taka value={a.balance} /></p>
+            <p className={`num mt-3 text-xl font-medium ${cmpMoney(a.balance, '0') < 0 ? 'text-danger' : ''}`}><Taka value={a.balance} /></p>
           </Card>
         ))}
       </div>
@@ -232,7 +232,7 @@ function TrialBalance() {
               ))}
             </tbody>
             {r && (
-              <tfoot className="border-t-2 border-border font-semibold">
+              <tfoot className="border-t-2 border-border font-medium">
                 <tr><td className="px-4 py-2.5">{t('accounts.total')}</td><td className="num px-4 py-2.5 text-right"><Taka value={r.total_debit} /></td><td className="num px-4 py-2.5 text-right"><Taka value={r.total_credit} /></td></tr>
               </tfoot>
             )}
